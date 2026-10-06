@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on FinnTidd.World</title>
-		<link>http://localhost:1313/tags/</link>
+		<link>https://finntidd.world/tags/</link>
 		<description>Recent content in Tags on FinnTidd.World</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,26 +12,26 @@
 		
 			<lastBuildDate>Fri, 11 Sep 2026 12:18:40 -0400</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://finntidd.world/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Freewrites</title>
-				<link>http://localhost:1313/tags/freewrites/</link>
+				<link>https://finntidd.world/tags/freewrites/</link>
 				<pubDate>Fri, 11 Sep 2026 12:18:40 -0400</pubDate>
-				<guid>http://localhost:1313/tags/freewrites/</guid>
+				<guid>https://finntidd.world/tags/freewrites/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>School</title>
-				<link>http://localhost:1313/tags/school/</link>
+				<link>https://finntidd.world/tags/school/</link>
 				<pubDate>Fri, 11 Sep 2026 12:18:40 -0400</pubDate>
-				<guid>http://localhost:1313/tags/school/</guid>
+				<guid>https://finntidd.world/tags/school/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Steam</title>
-				<link>http://localhost:1313/tags/steam/</link>
+				<link>https://finntidd.world/tags/steam/</link>
 				<pubDate>Fri, 11 Sep 2026 12:18:40 -0400</pubDate>
-				<guid>http://localhost:1313/tags/steam/</guid>
+				<guid>https://finntidd.world/tags/steam/</guid>
 				<description></description>
 			</item>
 	</channel>

@@ -2,44 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/</loc>
+    <loc>https://finntidd.world/</loc>
+    <lastmod>2026-10-06T17:00:35-04:00</lastmod>
+  </url><url>
+    <loc>https://finntidd.world/school/</loc>
+    <lastmod>2026-10-06T17:00:35-04:00</lastmod>
+  </url><url>
+    <loc>https://finntidd.world/school/test/</loc>
+    <lastmod>2026-10-06T17:00:35-04:00</lastmod>
+  </url><url>
+    <loc>https://finntidd.world/links/</loc>
     <lastmod>2026-09-13T10:54:41-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/links/</loc>
+    <loc>https://finntidd.world/links/oldlinks/</loc>
     <lastmod>2026-09-13T10:54:41-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/links/oldlinks/</loc>
-    <lastmod>2026-09-13T10:54:41-04:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/first/</loc>
+    <loc>https://finntidd.world/posts/first/</loc>
     <lastmod>2026-09-12T09:54:51-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/</loc>
+    <loc>https://finntidd.world/posts/</loc>
     <lastmod>2026-09-12T09:54:51-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/freewrites/</loc>
+    <loc>https://finntidd.world/tags/freewrites/</loc>
     <lastmod>2026-09-11T12:18:40-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/school/personalpassion/</loc>
+    <loc>https://finntidd.world/school/personalpassion/</loc>
     <lastmod>2026-09-11T12:18:40-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/school/</loc>
+    <loc>https://finntidd.world/tags/school/</loc>
     <lastmod>2026-09-11T12:18:40-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/school/</loc>
+    <loc>https://finntidd.world/tags/steam/</loc>
     <lastmod>2026-09-11T12:18:40-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/steam/</loc>
+    <loc>https://finntidd.world/tags/</loc>
     <lastmod>2026-09-11T12:18:40-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2026-09-11T12:18:40-04:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/school/mywhy/</loc>
+    <loc>https://finntidd.world/school/mywhy/</loc>
     <lastmod>2026-09-10T12:18:40-04:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://finntidd.world/categories/</loc>
   </url><url>
-    <loc>http://localhost:1313/series/</loc>
+    <loc>https://finntidd.world/series/</loc>
   </url>
 </urlset>
