@@ -11,7 +11,7 @@ This website is a collection of everything I do, documented so its easier for yo
 * [My posts](/posts/)
 * [GitHub](https://github.com/finncoolcoder)
 * [Instagram](https://instagram.com/finntidd1)
-* [YouTube](https://youtube.com/@finndolf/)
+* [YouTube](https://youtube.com/@finntidd1/)
 
 [![Build and Deploy](https://github.com/finncoolcoder/finntidd/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/finncoolcoder/finntidd/actions/workflows/deploy.yml)
 
