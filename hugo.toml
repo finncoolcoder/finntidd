@@ -1,5 +1,5 @@
 baseURL = "https://finntidd.world/"
-languageCode = "en-us"
+locale = "en-US"
 title = "FinnTidd.World"
 theme = "risotto-0.5.1"
 

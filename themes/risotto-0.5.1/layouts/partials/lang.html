@@ -1,25 +1,25 @@
 <p>
-    {{ $siteLanguages := .Site.Languages }}
+    {{ $siteLanguages := hugo.Sites }}
     {{ $pageLang := .Page.Lang }}
     
     {{ $currentPage := . }}
     {{ $pageName := "" }}
-    {{ range .Site.Menus.main }}
+    {{ range site.Menus.main }}
       {{ if eq ($currentPage.Permalink) (.URL | absLangURL) }}
         {{ $pageName = .Name }}
       {{ end }}
     {{ end }}
     
     {{ range .Page.AllTranslations }}
-      {{ $translation := .}}
+      {{ $translation := . }}
       {{ range $siteLanguages }}
-          {{ if eq $translation.Lang .Lang }}
+          {{ if eq $translation.Lang .Language.Lang }}
             {{ $selected := false }}
-            {{ if eq $pageLang .Lang }}
-                <br/><span class="active">$ echo $LANG<br/><b>{{ .LanguageName }}</b></span><br/>
+            {{ if eq $pageLang .Language.Lang }}
+                <br/><span class="active">$ echo $LANG<br/><b>{{ .Language.Label }}</b></span><br/>
 
             {{ else }}
-                <br/><a href="{{ $translation.Permalink }}">export LANG={{ .LanguageName }}; ./{{ $pageName }}</a><br/>
+                <br/><a href="{{ $translation.Permalink }}">export LANG={{ .Language.Label }}; ./{{ $pageName }}</a><br/>
             {{ end }}
           {{ end }}
       {{ end }}
