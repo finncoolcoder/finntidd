@@ -10,7 +10,7 @@ sectionPagesMenu = "main"
 [pagination]
 pagerSize = 20
 
-# ── Risotto ──────────────────────────────────────────
+# ── Risotto ────  ──────────────────────────────────────
 [params]
 
 [params.theme]
